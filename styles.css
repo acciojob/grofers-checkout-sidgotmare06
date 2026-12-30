@@ -1,2 +1,43 @@
 
-/* Your CSS Code here. */
+/* Your CSS Code here. *//* Your CSS Code here. */
+body {
+    font-family: Arial, sans-serif;
+    padding: 30px;
+    background-color: #f4f4f4;
+}
+
+h2 {
+    color: #333;
+}
+
+table {
+    width: 400px;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #3498db;
+    color: white;
+}
+
+.total {
+    background-color: #d4edda;
+    color: green;
+    font-weight: bold;
+}
+button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
